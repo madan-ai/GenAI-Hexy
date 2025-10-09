@@ -1,0 +1,2 @@
+Alex Doe
+Python developer with 6 years experience. SQL, Azure Data Factory, Airflow.
